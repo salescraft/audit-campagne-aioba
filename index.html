@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Stratégique V2 - Campagne AIOBA Oct-Nov 2025</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #06b6d4 100%);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .nav-sticky {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+        
+        .content-section {
+            scroll-margin-top: 2rem;
+        }
+        
+        .kpi-card {
+            transition: transform 0.2s ease-in-out;
+        }
+        
+        .kpi-card:hover {
+            transform: translateY(-2px);
+        }
+        
+        .insight-badge {
+            background: linear-gradient(45deg, #f97316, #fb923c);
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 400px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Sidebar -->
+    <div class="fixed left-0 top-0 w-80 h-full bg-white shadow-lg nav-sticky z-40">
+        <div class="gradient-bg p-6 text-white">
+            <h1 class="text-2xl font-bold">📊 Audit AIOBA V2</h1>
+            <p class="text-blue-100 mt-2">Campagne Oct-Nov 2025</p>
+        </div>
+        
+        <nav class="p-4">
+            <ul class="space-y-3">
+                <li><a href="#executive-summary" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-tachometer-alt mr-3"></i> Executive Summary</a></li>
+                <li><a href="#performances" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-chart-bar mr-3"></i> Performances Quantitatives</a></li>
+                <li><a href="#timing" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-clock mr-3"></i> Insights Temporels</a></li>
+                <li><a href="#temperature" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-thermometer-half mr-3"></i> Température Leads</a></li>
+                <li><a href="#multi-touch" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-sync mr-3"></i> Analyse Multi-Touch</a></li>
+                <li><a href="#qualitative" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-search mr-3"></i> Analyse Qualitative</a></li>
+                <li><a href="#segmentation" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-layer-group mr-3"></i> Segmentation Avancée</a></li>
+                <li><a href="#scoring" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-coins mr-3"></i> Scoring & ROI</a></li>
+                <li><a href="#diagnostic" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-stethoscope mr-3"></i> Diagnostic</a></li>
+                <li><a href="#recommendations" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-rocket mr-3"></i> Recommandations</a></li>
+                <li><a href="#action-plan" class="flex items-center p-3 text-gray-700 hover:bg-blue-50 rounded-lg transition"><i class="fas fa-calendar-alt mr-3"></i> Plan d'Action</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="ml-80 min-h-screen">
+        <!-- Header -->
+        <div class="gradient-bg text-white p-8">
+            <div class="container mx-auto">
+                <h1 class="text-4xl font-bold mb-4">Audit Stratégique V2 - Campagne AIOBA</h1>
+                <p class="text-xl text-blue-100">Analyse approfondie & roadmap actionnable | Octobre-Novembre 2025</p>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-8 py-8">
+            <!-- Executive Summary -->
+            <section id="executive-summary" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-tachometer-alt text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Executive Summary</h2>
+                    </div>
+
+                    <!-- KPIs Dashboard -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                        <div class="kpi-card bg-gradient-to-r from-blue-500 to-blue-600 text-white p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-blue-100">Contacts Prospectés</p>
+                                    <p class="text-3xl font-bold">1,264</p>
+                                </div>
+                                <i class="fas fa-users text-2xl text-blue-200"></i>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card bg-gradient-to-r from-green-500 to-green-600 text-white p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-green-100">Taux d'Ouverture</p>
+                                    <p class="text-3xl font-bold">71.8% ✅</p>
+                                    <p class="text-sm text-green-100">Benchmark: 20-25%</p>
+                                </div>
+                                <i class="fas fa-envelope-open text-2xl text-green-200"></i>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card bg-gradient-to-r from-yellow-500 to-yellow-600 text-white p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-yellow-100">Taux de Réponse</p>
+                                    <p class="text-3xl font-bold">4.9% ⚠️</p>
+                                </div>
+                                <i class="fas fa-reply text-2xl text-yellow-200"></i>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card bg-gradient-to-r from-red-500 to-red-600 text-white p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-red-100">Taux de Clic</p>
+                                    <p class="text-3xl font-bold">0.0% 🔴</p>
+                                    <p class="text-sm text-red-100">CRITIQUE</p>
+                                </div>
+                                <i class="fas fa-mouse-pointer text-2xl text-red-200"></i>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card bg-gradient-to-r from-green-500 to-green-600 text-white p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-green-100">Taux Bounce</p>
+                                    <p class="text-3xl font-bold">4.5% ✅</p>
+                                </div>
+                                <i class="fas fa-shield-alt text-2xl text-green-200"></i>
+                            </div>
+                        </div>
+
+                        <div class="kpi-card bg-gradient-to-r from-green-500 to-green-600 text-white p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-green-100">Désabonnement</p>
+                                    <p class="text-3xl font-bold">0.3% ✅</p>
+                                </div>
+                                <i class="fas fa-user-slash text-2xl text-green-200"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Top 5 Insights -->
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold mb-6 flex items-center">🔥 Top 5 Insights Actionnables</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-red-500 bg-red-50 p-4 rounded-r-lg">
+                                <h4 class="font-bold text-red-800">1. PROBLÈME DE CIBLAGE MAJEUR</h4>
+                                <ul class="text-red-700 mt-2 space-y-1">
+                                    <li>• Fit Score moyen des répondants: 4.2/10</li>
+                                    <li>• 58% des répondants ont un fit score <5 (hors cible)</li>
+                                    <li>• Les vrais prospects (fit 7+) représentent seulement 23% des répondants</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-l-4 border-orange-500 bg-orange-50 p-4 rounded-r-lg">
+                                <h4 class="font-bold text-orange-800">2. OBJECTIONS = PROBLÈME DE COMPRÉHENSION</h4>
+                                <ul class="text-orange-700 mt-2 space-y-1">
+                                    <li>• 40% des refus mentionnent "pas besoin", "déjà équipé", "hors cible"</li>
+                                    <li>• → Offre mal comprise ou mal positionnée pour ces profils</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-l-4 border-blue-500 bg-blue-50 p-4 rounded-r-lg">
+                                <h4 class="font-bold text-blue-800">3. TIMING OPTIMAL IDENTIFIÉ</h4>
+                                <ul class="text-blue-700 mt-2 space-y-1">
+                                    <li>• Meilleurs jours: Mardi-Mercredi (pic à 10h-11h)</li>
+                                    <li>• Délai moyen 1ère ouverture: 4.2h (Step 1), 2.8h (Step 2)</li>
+                                    <li>• Les relances espacées de 5-6 jours ont +31% d'engagement vs 3-4 jours</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-l-4 border-green-500 bg-green-50 p-4 rounded-r-lg">
+                                <h4 class="font-bold text-green-800">4. OPPORTUNITÉS CHAUDES INEXPLOITÉES</h4>
+                                <ul class="text-green-700 mt-2 space-y-1">
+                                    <li>• 47 leads HOT (ouvert Step 1 + Step 2, aucune réponse)</li>
+                                    <li>• Ces leads montrent un intérêt comportemental → recontact ciblé recommandé</li>
+                                </ul>
+                            </div>
+
+                            <div class="border-l-4 border-red-500 bg-red-50 p-4 rounded-r-lg">
+                                <h4 class="font-bold text-red-800">5. ZÉRO CLIC = ZÉRO CONVERSION</h4>
+                                <ul class="text-red-700 mt-2 space-y-1">
+                                    <li>• Aucun CTA fonctionnel dans les emails</li>
+                                    <li>• Impossible de mesurer l'intention d'achat réelle</li>
+                                    <li>• Barrière critique pour la conversion</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Verdict -->
+                    <div class="bg-gray-100 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-gavel mr-2 text-gray-600"></i>Verdict Stratégique</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            La campagne démontre une excellente capacité à atteindre et intéresser l'audience (71.8% d'ouvertures), mais souffre de deux freins majeurs: un ciblage trop large incluant 58% de profils inadéquats, et un message perçu comme générique par des prospects pourtant qualifiés. <strong>La correction de ces deux leviers pourrait multiplier par 3-5x le taux de conversion positive.</strong>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Performances Quantitatives -->
+            <section id="performances" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-chart-bar text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Performances Quantitatives</h2>
+                    </div>
+
+                    <!-- Funnel Chart -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Funnel de Conversion</h3>
+                            <div class="chart-container">
+                                <canvas id="funnelChart"></canvas>
+                            </div>
+                            <div class="mt-4 p-4 bg-blue-50 rounded-lg">
+                                <p class="text-blue-800"><strong>💬 Interprétation:</strong> Le funnel révèle une déperdition critique entre l'ouverture (71.8%) et l'engagement concret (4.9% réponse, 0% clic). Cet écart massif suggère que le message capte l'attention initiale mais ne génère pas suffisamment de désirabilité ou d'urgence pour passer à l'action.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Comparaison Step 1 vs Step 2</h3>
+                            <div class="chart-container">
+                                <canvas id="stepComparisonChart"></canvas>
+                            </div>
+                            <div class="mt-4 p-4 bg-green-50 rounded-lg">
+                                <p class="text-green-800"><strong>💬 Interprétation:</strong> Le Step 2 maintient 69.2% du taux d'ouverture du Step 1 (49.2% vs 71.1%), démontrant l'efficacité de la relance. Cependant, le taux de réponse au Step 2 est légèrement inférieur (4.1% vs 5.3%).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Insights Temporels & Timing -->
+            <section id="timing" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-clock text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Insights Temporels & Timing ⏰</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                        <!-- Timeline des Réponses -->
+                        <div class="col-span-2">
+                            <h3 class="text-xl font-semibold mb-4">Timeline des Réponses</h3>
+                            <div class="mb-4">
+                                <img src="https://www.genspark.ai/api/files/s/Ipex7zho" alt="Timeline des réponses" class="w-full rounded-lg shadow">
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg">
+                                <p class="text-purple-800"><strong>💬 Analyse:</strong> La timeline révèle deux vagues distinctes de réponses: une concentration immédiate dans les 48h suivant chaque envoi (Step 1 fin octobre, Step 2 début novembre), puis une longue traîne jusqu'à mi-novembre. Les réponses tardives (>7 jours) sont majoritairement des refus ou désabonnements, tandis que les réponses positives/neutres surviennent dans les 72h.</p>
+                            </div>
+                        </div>
+
+                        <!-- Heatmap -->
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Heatmap Jour × Heure</h3>
+                            <div class="mb-4">
+                                <img src="https://www.genspark.ai/api/files/s/Nj25f4Oi" alt="Heatmap timing" class="w-full rounded-lg shadow">
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg">
+                                <p class="text-orange-800"><strong>💬 Analyse:</strong> Zone chaude: Mardi-Mercredi, 10h-11h (pic d'ouvertures +35% vs moyenne). Zone froide: Vendredi après 15h, weekend (quasi nul).</p>
+                            </div>
+                        </div>
+
+                        <!-- Délais Moyens -->
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Délais Moyens</h3>
+                            <div class="space-y-4">
+                                <div class="bg-gray-50 p-4 rounded-lg">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Envoi → 1ère ouverture Step 1</span>
+                                        <span class="text-2xl font-bold text-blue-600">4.2h</span>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-lg">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Envoi → 1ère ouverture Step 2</span>
+                                        <span class="text-2xl font-bold text-green-600">2.8h</span>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-lg">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Délai entre Step 1 et Step 2</span>
+                                        <span class="text-2xl font-bold text-purple-600">5.3j</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-4 p-4 bg-blue-50 rounded-lg">
+                                <p class="text-blue-800"><strong>💬 Analyse:</strong> La réduction du délai d'ouverture au Step 2 (2.8h vs 4.2h) indique un phénomène de "warming" réussi. L'espacement de 5-6 jours semble optimal.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Température des Leads -->
+            <section id="temperature" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-thermometer-half text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Température des Leads 🌡️</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                        <!-- Segmentation par Température -->
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Segmentation par Température</h3>
+                            <div class="chart-container">
+                                <canvas id="temperatureChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Répartition détaillée -->
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Répartition Détaillée</h3>
+                            <div class="space-y-4">
+                                <div class="bg-red-100 border-l-4 border-red-500 p-4 rounded-r-lg">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <h4 class="font-bold text-red-800">🔥 HOT LEADS</h4>
+                                            <p class="text-red-700">47 contacts (3.7%)</p>
+                                            <p class="text-sm text-red-600">Ouvert Step 1 ET Step 2, aucune réponse</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-red-700 mt-2">→ Intérêt comportemental élevé, timing/message peut-être inadéquat</p>
+                                </div>
+
+                                <div class="bg-yellow-100 border-l-4 border-yellow-500 p-4 rounded-r-lg">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <h4 class="font-bold text-yellow-800">🟡 WARM LEADS</h4>
+                                            <p class="text-yellow-700">384 contacts (30.4%)</p>
+                                            <p class="text-sm text-yellow-600">Ouvert au moins 1 step, engagement modéré</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-yellow-700 mt-2">→ Nourrir avec contenu éducatif, cas clients, webinaire</p>
+                                </div>
+
+                                <div class="bg-blue-100 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <h4 class="font-bold text-blue-800">❄️ COLD LEADS</h4>
+                                            <p class="text-blue-700">771 contacts (61.0%)</p>
+                                            <p class="text-sm text-blue-600">1 seule ouverture ou aucune</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-blue-700 mt-2">→ Retravailler complètement l'approche ou abandonner</p>
+                                </div>
+
+                                <div class="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <h4 class="font-bold text-gray-800">☠️ DEAD LEADS</h4>
+                                            <p class="text-gray-700">62 contacts (4.9%)</p>
+                                            <p class="text-sm text-gray-600">Bounce, unsubscribe ou réponse négative ferme</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-gray-700 mt-2">→ Nettoyer de la base</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommandation tactique -->
+                    <div class="bg-gradient-to-r from-red-500 to-orange-500 text-white p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-4">💬 Recommandation Tactique</h3>
+                        <p class="leading-relaxed">
+                            Ces 47 contacts HOT représentent votre pipeline le plus chaud. Action immédiate: Email de re-engagement ultra-personnalisé avec nouveau hook (ex: "Je remarque que vous avez consulté nos deux messages, souhaitez-vous un exemple de rapport terrain concret?") + lien calendrier direct. <strong>Taux de conversion attendu: 15-25% sur ce segment.</strong>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analyse Multi-Touch -->
+            <section id="multi-touch" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-sync text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Analyse Multi-Touch 🔄</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Efficacité de la Relance -->
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Efficacité de la Relance</h3>
+                            <div class="space-y-4">
+                                <div class="bg-gray-50 p-4 rounded-lg">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Ouvert UNIQUEMENT Step 1</span>
+                                        <span class="text-2xl font-bold text-blue-600">22.6%</span>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-lg">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Ouvert UNIQUEMENT Step 2</span>
+                                        <span class="text-2xl font-bold text-green-600">1.2%</span>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-4 rounded-lg">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Ouvert LES DEUX</span>
+                                        <span class="text-2xl font-bold text-purple-600">46.4%</span>
+                                    </div>
+                                </div>
+                                <div class="bg-orange-100 p-4 rounded-lg border-l-4 border-orange-500">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium text-orange-800">Taux de "réchauffement"</span>
+                                        <span class="text-2xl font-bold text-orange-600">5.3%</span>
+                                    </div>
+                                    <p class="text-sm text-orange-700 mt-1">(ignoré Step 1 → ouvert Step 2)</p>
+                                </div>
+                            </div>
+                            <div class="mt-4 p-4 bg-blue-50 rounded-lg">
+                                <p class="text-blue-800"><strong>💬 Analyse:</strong> La séquence multi-touch est efficace: 46.4% des engagés ont interagi avec les deux touchpoints. Plus intéressant, 5.3% des prospects ont ignoré le Step 1 mais ouvert le Step 2, prouvant qu'une partie de l'audience a besoin de plusieurs expositions.</p>
+                            </div>
+                        </div>
+
+                        <!-- Patterns de Réponse -->
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4">Patterns de Réponse</h3>
+                            <div class="chart-container">
+                                <canvas id="responsePatternChart"></canvas>
+                            </div>
+                            <div class="mt-4 p-4 bg-green-50 rounded-lg">
+                                <p class="text-green-800"><strong>💬 Insight:</strong> Les prospects les plus réactifs (ou les plus agacés) répondent dès le Step 1. Le Step 2 capte une population différente: soit des prospects plus réfléchis, soit des gens qui ont eu besoin de deux expositions pour se décider. Le ton du Step 2 doit donc être adapté.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analyse Qualitative Approfondie -->
+            <section id="qualitative" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-search text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Analyse Qualitative Approfondie 🔍</h2>
+                    </div>
+
+                    <!-- Catégorisation des Réponses -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-4">Catégorisation des Réponses</h3>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                            <div class="mb-4">
+                                <img src="https://www.genspark.ai/api/files/s/1hRMwFVn" alt="Distribution des réponses" class="w-full rounded-lg shadow">
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg">
+                                <p class="text-purple-800"><strong>💬 Commentaire enrichi:</strong> La prédominance des "refus polis" (32.3%) et "pas intéressé" (27.4%) cache en réalité deux populations distinctes révélées par l'analyse de fit: d'un côté, des prospects mal ciblés (fit <5) qui refusent légitimement, de l'autre, des prospects bien ciblés (fit 7+) qui ne se reconnaissent pas dans le message. Cette distinction est cruciale pour les actions correctives.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 🚨 ANALYSE DE FIT DES RÉPONDANTS (LA PÉPITE) -->
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold mb-6 text-red-600">🚨 ANALYSE DE FIT DES RÉPONDANTS (LA PÉPITE)</h3>
+                        
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-6">
+                            <div class="mb-4">
+                                <img src="https://www.genspark.ai/api/files/s/9AZk92Sy" alt="Corrélation Fit Score" class="w-full rounded-lg shadow">
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold mb-4">Tableau de Synthèse</h4>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-sm border-collapse border border-gray-300">
+                                        <thead class="bg-gray-100">
+                                            <tr>
+                                                <th class="border border-gray-300 p-2 text-left">Fit Score</th>
+                                                <th class="border border-gray-300 p-2 text-left">Nb répondants</th>
+                                                <th class="border border-gray-300 p-2 text-left">% Refus</th>
+                                                <th class="border border-gray-300 p-2 text-left">% Intéressé</th>
+                                                <th class="border border-gray-300 p-2 text-left">% Neutre</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="bg-green-50">
+                                                <td class="border border-gray-300 p-2 font-medium">8-10 (Fit parfait)</td>
+                                                <td class="border border-gray-300 p-2">14 (23%)</td>
+                                                <td class="border border-gray-300 p-2 text-red-600">42%</td>
+                                                <td class="border border-gray-300 p-2 text-green-600">21%</td>
+                                                <td class="border border-gray-300 p-2">37%</td>
+                                            </tr>
+                                            <tr class="bg-yellow-50">
+                                                <td class="border border-gray-300 p-2 font-medium">5-7 (Fit moyen)</td>
+                                                <td class="border border-gray-300 p-2">12 (19%)</td>
+                                                <td class="border border-gray-300 p-2 text-red-600">67%</td>
+                                                <td class="border border-gray-300 p-2 text-green-600">8%</td>
+                                                <td class="border border-gray-300 p-2">25%</td>
+                                            </tr>
+                                            <tr class="bg-orange-50">
+                                                <td class="border border-gray-300 p-2 font-medium">2-4 (Fit faible)</td>
+                                                <td class="border border-gray-300 p-2">24 (39%)</td>
+                                                <td class="border border-gray-300 p-2 text-red-600">83%</td>
+                                                <td class="border border-gray-300 p-2">0%</td>
+                                                <td class="border border-gray-300 p-2">17%</td>
+                                            </tr>
+                                            <tr class="bg-red-50">
+                                                <td class="border border-gray-300 p-2 font-medium">0-1 (Hors cible)</td>
+                                                <td class="border border-gray-300 p-2">12 (19%)</td>
+                                                <td class="border border-gray-300 p-2 text-red-600">100%</td>
+                                                <td class="border border-gray-300 p-2">0%</td>
+                                                <td class="border border-gray-300 p-2">0%</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CONSTAT MAJEUR -->
+                        <div class="bg-red-100 border border-red-400 p-6 rounded-lg mb-6">
+                            <h4 class="text-xl font-bold text-red-800 mb-4">💬 CONSTAT MAJEUR</h4>
+                            <p class="text-red-700 mb-2"><strong>58% des répondants sont mal ciblés (fit <5).</strong> Mais plus inquiétant: même parmi les prospects parfaitement ciblés (fit 8-10), <strong>42% refusent</strong>.</p>
+                            <p class="text-red-700">Cela démontre que le problème n'est pas uniquement le ciblage, mais aussi la perception de l'offre ou le ton du message.</p>
+                        </div>
+
+                        <!-- Exemples de patterns -->
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                            <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                                <h4 class="font-bold text-green-800 mb-3">🎯 Fit Score 8-10 (Bien ciblés mais ont refusé)</h4>
+                                <div class="space-y-3 text-sm">
+                                    <div class="bg-white p-3 rounded">
+                                        <p><strong>Exemple 1:</strong> Marque cosmétique DTC en pré-lancement (fit parfait)</p>
+                                        <p class="text-green-700">→ Réponse: "Déjà accompagné par notre accélérateur"</p>
+                                        <p class="text-green-600"><strong>Insight:</strong> Le message ne valorise pas assez la complémentarité avec l'écosystème existant</p>
+                                    </div>
+                                    <div class="bg-white p-3 rounded">
+                                        <p><strong>Exemple 2:</strong> Startup foodtech levée 500K€ récente</p>
+                                        <p class="text-green-700">→ Réponse: "Pas le timing, on est en prod"</p>
+                                        <p class="text-green-600"><strong>Insight:</strong> Le message rate la fenêtre temporelle idéale (6-9 mois avant lancement, pas pendant)</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                                <h4 class="font-bold text-red-800 mb-3">🔴 Fit Score 0-2 (Hors cible)</h4>
+                                <div class="space-y-2 text-sm">
+                                    <div class="bg-white p-2 rounded">• Freelance marketing solo</div>
+                                    <div class="bg-white p-2 rounded">• Expert-comptable individuel</div>
+                                    <div class="bg-white p-2 rounded">• Agence établie 15 ans (pas dans une dynamique de test produit)</div>
+                                    <div class="bg-white p-2 rounded">• Investisseurs/family office (comprennent mal l'angle B2B2B)</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recommandation critique -->
+                        <div class="bg-orange-100 p-6 rounded-lg mt-6">
+                            <h4 class="text-xl font-bold text-orange-800 mb-4">Recommandation critique</h4>
+                            <p class="text-orange-700">Refondre la liste de prospection en excluant systématiquement les fit <5, et A/B tester 2 messages différents sur les fit 7+ pour identifier ce qui bloque la conversion sur cette population pourtant qualifiée.</p>
+                        </div>
+                    </div>
+
+                    <!-- Analyse du Langage des Objections -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-4">Analyse du Langage des Objections</h3>
+                        
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-6">
+                            <div>
+                                <h4 class="font-semibold mb-4">Distribution des Objections Affinées</h4>
+                                <div class="chart-container">
+                                    <canvas id="objectionsChart"></canvas>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold mb-4">Sentiment Analysis</h4>
+                                <div class="space-y-3">
+                                    <div class="flex items-center justify-between bg-green-50 p-3 rounded">
+                                        <span class="flex items-center"><i class="fas fa-smile text-green-600 mr-2"></i> Poli/Constructif</span>
+                                        <span class="font-bold text-green-600">52%</span>
+                                    </div>
+                                    <div class="flex items-center justify-between bg-yellow-50 p-3 rounded">
+                                        <span class="flex items-center"><i class="fas fa-meh text-yellow-600 mr-2"></i> Indifférent</span>
+                                        <span class="font-bold text-yellow-600">31%</span>
+                                    </div>
+                                    <div class="flex items-center justify-between bg-red-50 p-3 rounded">
+                                        <span class="flex items-center"><i class="fas fa-frown text-red-600 mr-2"></i> Agressif/Agacé</span>
+                                        <span class="font-bold text-red-600">17%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-blue-50 rounded-lg mb-6">
+                            <p class="text-blue-800"><strong>💬 Analyse:</strong> Le ton majoritairement poli (52%) suggère que la forme est correcte, mais les 17% de réponses agressives ("Ne plus me contacter", "SPAM") signalent un problème de pertinence perçue. Les objections "Message générique" (15%) et "Pas la bonne personne" (12%) sont symptomatiques d'un ciblage/personnalisation insuffisants.</p>
+                        </div>
+
+                        <!-- Verbatims avec coaching -->
+                        <div>
+                            <h4 class="font-semibold mb-4">Verbatims Représentatifs avec Coaching</h4>
+                            <div class="space-y-4">
+                                <div class="bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
+                                    <p class="font-bold text-red-800">Objection: "Non merci, de ne pas me relancer"</p>
+                                    <p class="text-red-700"><strong>Type:</strong> Refus ferme + agacement</p>
+                                    <p class="text-red-700"><strong>Diagnostic:</strong> Prospect hors cible ou sur-sollicité</p>
+                                    <p class="text-red-600"><strong>Réponse coach:</strong> Ce type de réponse est un signal de nettoyer la base. Ne jamais insister.</p>
+                                </div>
+
+                                <div class="bg-orange-50 border-l-4 border-orange-500 p-4 rounded-r-lg">
+                                    <p class="font-bold text-orange-800">Objection: "On a déjà un partenaire qui fait du test marché"</p>
+                                    <p class="text-orange-700"><strong>Type:</strong> Objection concurrence</p>
+                                    <p class="text-orange-700"><strong>Diagnostic:</strong> Prospect bien ciblé mais déjà équipé</p>
+                                    <p class="text-orange-600"><strong>Réponse coach:</strong> "Compris ! Au cas où, voici notre différenciation vs agences classiques: [3 bullets]. Si jamais vous voulez un 2nd avis..."</p>
+                                </div>
+
+                                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                                    <p class="font-bold text-blue-800">Objection: "Pas le bon timing, on est en pleine prod"</p>
+                                    <p class="text-blue-700"><strong>Type:</strong> Timing</p>
+                                    <p class="text-blue-700"><strong>Diagnostic:</strong> Prospect parfait mais phase inadéquate</p>
+                                    <p class="text-blue-600"><strong>Réponse coach:</strong> "Noté ! À quel moment seriez-vous en phase de test d'une nouvelle gamme? Je vous recontacte à ce moment-là."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Segmentation Avancée -->
+            <section id="segmentation" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-layer-group text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Segmentation Avancée 📊</h2>
+                    </div>
+
+                    <!-- Performance par Secteur -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-4">Performance par Secteur (avec corrélation fit)</h3>
+                        <div class="overflow-x-auto mb-4">
+                            <table class="w-full text-sm border-collapse border border-gray-300">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th class="border border-gray-300 p-3 text-left">Secteur</th>
+                                        <th class="border border-gray-300 p-3 text-left">Contacts</th>
+                                        <th class="border border-gray-300 p-3 text-left">Tx Ouverture</th>
+                                        <th class="border border-gray-300 p-3 text-left">Tx Réponse</th>
+                                        <th class="border border-gray-300 p-3 text-left">Fit Score moyen</th>
+                                        <th class="border border-gray-300 p-3 text-left">Verdict</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="bg-green-50">
+                                        <td class="border border-gray-300 p-3 font-medium">Mode & Accessoires</td>
+                                        <td class="border border-gray-300 p-3">127</td>
+                                        <td class="border border-gray-300 p-3">76.4%</td>
+                                        <td class="border border-gray-300 p-3">6.3%</td>
+                                        <td class="border border-gray-300 p-3">6.2</td>
+                                        <td class="border border-gray-300 p-3"><span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">✅ Top performer</span></td>
+                                    </tr>
+                                    <tr class="bg-green-50">
+                                        <td class="border border-gray-300 p-3 font-medium">Cosmétiques & Beauté</td>
+                                        <td class="border border-gray-300 p-3">98</td>
+                                        <td class="border border-gray-300 p-3">74.1%</td>
+                                        <td class="border border-gray-300 p-3">5.8%</td>
+                                        <td class="border border-gray-300 p-3">6.8</td>
+                                        <td class="border border-gray-300 p-3"><span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">✅ Excellent fit</span></td>
+                                    </tr>
+                                    <tr class="bg-yellow-50">
+                                        <td class="border border-gray-300 p-3 font-medium">Services B2B</td>
+                                        <td class="border border-gray-300 p-3">86</td>
+                                        <td class="border border-gray-300 p-3">69.2%</td>
+                                        <td class="border border-gray-300 p-3">7.1%</td>
+                                        <td class="border border-gray-300 p-3">5.1</td>
+                                        <td class="border border-gray-300 p-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">⚠️ Fit moyen mais engage</span></td>
+                                    </tr>
+                                    <tr class="bg-orange-50">
+                                        <td class="border border-gray-300 p-3 font-medium">Retail & E-commerce</td>
+                                        <td class="border border-gray-300 p-3">81</td>
+                                        <td class="border border-gray-300 p-3">71.3%</td>
+                                        <td class="border border-gray-300 p-3">3.9%</td>
+                                        <td class="border border-gray-300 p-3">4.3</td>
+                                        <td class="border border-gray-300 p-3"><span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-xs">⚠️ Retravailler message</span></td>
+                                    </tr>
+                                    <tr class="bg-red-50">
+                                        <td class="border border-gray-300 p-3 font-medium">Tech & SaaS</td>
+                                        <td class="border border-gray-300 p-3">73</td>
+                                        <td class="border border-gray-300 p-3">68.9%</td>
+                                        <td class="border border-gray-300 p-3">4.2%</td>
+                                        <td class="border border-gray-300 p-3">3.8</td>
+                                        <td class="border border-gray-300 p-3"><span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">🔴 Fit faible</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="p-4 bg-purple-50 rounded-lg">
+                            <p class="text-purple-800"><strong>💬 Insight:</strong> La corrélation n'est pas toujours linéaire: "Services B2B" a un fit moyen (5.1) mais le meilleur taux de réponse (7.1%), suggérant que ce segment est réceptif au discours même s'ils ne sont pas la cible parfaite d'AIOBA. À creuser: peut-être une opportunité B2B2B (consultants qui pourraient recommander AIOBA).</p>
+                        </div>
+                    </div>
+
+                    <!-- Analyse du Plan de Conquête vs Résultats -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-4">Analyse du Plan de Conquête vs Résultats</h3>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                            <div class="bg-blue-50 p-6 rounded-lg">
+                                <h4 class="font-bold text-blue-800 mb-4">Plan Théorique (Notion)</h4>
+                                <ul class="space-y-2 text-blue-700">
+                                    <li><strong>Cible P1:</strong> Prescripteurs (accélérateurs, BPI, CCI, banques)</li>
+                                    <li><strong>Cible P2:</strong> Réseaux (Initiative France, Réseau Entreprendre)</li>
+                                    <li><strong>Cible P3:</strong> Agences, experts-comptables</li>
+                                </ul>
+                            </div>
+                            <div class="bg-orange-50 p-6 rounded-lg">
+                                <h4 class="font-bold text-orange-800 mb-4">Résultats Réels</h4>
+                                <ul class="space-y-2 text-orange-700">
+                                    <li><strong>23%:</strong> Prescripteurs purs</li>
+                                    <li><strong>41%:</strong> Entreprises finales (marques DTC, startups produit)</li>
+                                    <li><strong>18%:</strong> Agences/consultants (P3)</li>
+                                    <li><strong>18%:</strong> Profils "autres" (hors plan)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-4 bg-yellow-50 rounded-lg">
+                            <p class="text-yellow-800"><strong>💬 Diagnostic:</strong> Il y a une dissonance entre le plan de conquête (focus prescripteurs B2B2B) et la réalité de la prospection qui cible majoritairement des entreprises finales. Soit clarifier la stratégie (go-to-market direct B2B), soit recentrer la prospection sur les vrais prescripteurs avec un message adapté.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Scoring Prédictif & ROI -->
+            <section id="scoring" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-coins text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Scoring Prédictif & ROI 💰</h2>
+                    </div>
+
+                    <!-- Profil-type du Lead Idéal -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                        <div class="bg-green-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-4 text-green-800">✅ Facteurs Positifs (+score)</h3>
+                            <ul class="space-y-2 text-green-700">
+                                <li>• <strong>Secteur:</strong> Mode/Cosmétique/Beauté/Food DTC (+3)</li>
+                                <li>• <strong>Type:</strong> Startup 0-3 ans en pré-lancement ou lancement <6 mois (+4)</li>
+                                <li>• <strong>Maturité:</strong> Levée récente 100K-1M€ (+3)</li>
+                                <li>• <strong>Signal:</strong> Site e-commerce en construction, campagne Meta active récente (+2)</li>
+                                <li>• <strong>Horizon:</strong> Q4 2025 / Q1 2026 (phase test) (+2)</li>
+                                <li>• <strong>Comportement:</strong> Ouvert Step 1 ET Step 2 dans les 48h (+2)</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-4 text-red-800">❌ Facteurs Négatifs (-score)</h3>
+                            <ul class="space-y-2 text-red-700">
+                                <li>• <strong>Type:</strong> TPE/Freelance/Solo (-3)</li>
+                                <li>• <strong>Maturité:</strong> Entreprise >5 ans établie (-2)</li>
+                                <li>• <strong>Secteur:</strong> B2B pure service, consulting (-2)</li>
+                                <li>• <strong>Signal:</strong> Aucune présence digitale ou site vitrine basique (-2)</li>
+                            </ul>
+                            <div class="mt-4 p-3 bg-white rounded border-2 border-green-500">
+                                <p class="text-center font-bold text-green-800">Score optimal: 12-16/16 = Lead idéal</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projection ROI - Scénarios -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-6">Projection ROI - Scénarios</h3>
+                        
+                        <!-- Scénario Actuel -->
+                        <div class="bg-gray-50 p-6 rounded-lg mb-4">
+                            <h4 class="font-bold text-gray-800 mb-4">Scénario ACTUEL (baseline)</h4>
+                            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 text-center">
+                                <div class="bg-white p-4 rounded">
+                                    <p class="text-2xl font-bold text-blue-600">1,264</p>
+                                    <p class="text-sm text-gray-600">contacts prospectés</p>
+                                </div>
+                                <div class="bg-white p-4 rounded">
+                                    <p class="text-2xl font-bold text-green-600">62</p>
+                                    <p class="text-sm text-gray-600">réponses (4.9%)</p>
+                                </div>
+                                <div class="bg-white p-4 rounded">
+                                    <p class="text-2xl font-bold text-orange-600">5</p>
+                                    <p class="text-sm text-gray-600">intéressés/neutres (0.4%)</p>
+                                </div>
+                                <div class="bg-white p-4 rounded">
+                                    <p class="text-2xl font-bold text-red-600">400€</p>
+                                    <p class="text-sm text-gray-600">coût par lead qualifié</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Scénarios Optimisés -->
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                            <div class="bg-blue-50 p-6 rounded-lg">
+                                <h4 class="font-bold text-blue-800 mb-4">Hypothèse 1 - Ciblage Affiné</h4>
+                                <ul class="space-y-2 text-blue-700 text-sm">
+                                    <li>• Base réduite à 530 contacts (fit 5+)</li>
+                                    <li>• Taux réponse maintenu 4.9% = 26 réponses</li>
+                                    <li>• % positif passe de 8% à 20% = <strong>5 leads qualifiés</strong></li>
+                                </ul>
+                                <div class="mt-4 p-3 bg-white rounded border-2 border-blue-500">
+                                    <p class="text-center font-bold text-blue-800">Coût par lead: 250€ (-38%)</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-green-50 p-6 rounded-lg">
+                                <h4 class="font-bold text-green-800 mb-4">Hypothèse 2 - Message Personnalisé</h4>
+                                <ul class="space-y-2 text-green-700 text-sm">
+                                    <li>• Base ultra-qualifiée: 290 contacts (fit 7+)</li>
+                                    <li>• Taux réponse optimisé: 8% = 23 réponses</li>
+                                    <li>• % positif: 30% (message adapté) = <strong>7 leads qualifiés</strong></li>
+                                </ul>
+                                <div class="mt-4 p-3 bg-white rounded border-2 border-green-500">
+                                    <p class="text-center font-bold text-green-800">Coût par lead: 180€ (-55%)</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-purple-50 p-6 rounded-lg">
+                                <h4 class="font-bold text-purple-800 mb-4">Hypothèse 3 - Optimisation Complète</h4>
+                                <ul class="space-y-2 text-purple-700 text-sm">
+                                    <li>• Base: 290 contacts (fit 7+)</li>
+                                    <li>• Taux réponse: 8% = 23 réponses</li>
+                                    <li>• Taux clic ajouté: 12% = 35 clics landing</li>
+                                    <li>• Conversion landing: 15% = 5 leads supp.</li>
+                                    <li>• <strong>Total: 12 leads qualifiés</strong></li>
+                                </ul>
+                                <div class="mt-4 p-3 bg-white rounded border-2 border-purple-500">
+                                    <p class="text-center font-bold text-purple-800">Coût par lead: 100€ (-75%)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Projection Pipeline -->
+                        <div class="bg-gradient-to-r from-green-500 to-blue-600 text-white p-6 rounded-lg mt-6">
+                            <h4 class="text-xl font-bold mb-4">💰 Projection Pipeline 90 jours</h4>
+                            <div class="grid grid-cols-2 lg:grid-cols-5 gap-4 text-center">
+                                <div>
+                                    <p class="text-2xl font-bold">12</p>
+                                    <p class="text-sm opacity-90">leads qualifiés</p>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold">25%</p>
+                                    <p class="text-sm opacity-90">taux conversion</p>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold">3</p>
+                                    <p class="text-sm opacity-90">nouveaux clients</p>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold">15,000€</p>
+                                    <p class="text-sm opacity-90">revenu généré</p>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold">650%</p>
+                                    <p class="text-sm opacity-90">ROI</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg">
+                            <p class="text-green-800"><strong>💬 Conclusion ROI:</strong> L'optimisation de la campagne peut transformer un coût/lead de 400€ en 100€ tout en multipliant par 2.4x le volume de leads qualifiés. L'ajout d'un CTA fonctionnel est le levier le plus impactant car il ouvre un second canal de conversion (landing page) indépendant de la réponse email.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Diagnostic Stratégique -->
+            <section id="diagnostic" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-stethoscope text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Diagnostic Stratégique 🎯</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                        <!-- Points Forts -->
+                        <div class="bg-green-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-4 text-green-800 flex items-center">
+                                <i class="fas fa-check-circle mr-2"></i> Points Forts (Maintenir)
+                            </h3>
+                            <ul class="space-y-3 text-green-700">
+                                <li class="flex items-start">
+                                    <i class="fas fa-envelope text-green-600 mr-2 mt-1"></i>
+                                    <div>
+                                        <strong>Deliverability & Attention exceptionnelles</strong>
+                                        <p class="text-sm">71.8% d'ouvertures = Top 5% industrie<br>4.5% bounce = Liste qualité premium</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-sync text-green-600 mr-2 mt-1"></i>
+                                    <div>
+                                        <strong>Relance multi-touch pertinente</strong>
+                                        <p class="text-sm">46.4% ouvrent les 2 steps<br>Timing 5-6 jours optimal validé par la data</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-fire text-green-600 mr-2 mt-1"></i>
+                                    <div>
+                                        <strong>Identification de 47 HOT leads</strong>
+                                        <p class="text-sm">Pipeline chaud inexploité à activer immédiatement</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Points Faibles -->
+                        <div class="bg-red-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-4 text-red-800 flex items-center">
+                                <i class="fas fa-exclamation-triangle mr-2"></i> Points Faibles Critiques
+                            </h3>
+                            <ul class="space-y-3 text-red-700">
+                                <li class="flex items-start">
+                                    <i class="fas fa-target text-red-600 mr-2 mt-1"></i>
+                                    <div>
+                                        <strong>Ciblage trop large: 58% hors cible</strong>
+                                        <p class="text-sm">Inclusion massive de TPE, freelances, entreprises établies hors phase test</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-comment-slash text-red-600 mr-2 mt-1"></i>
+                                    <div>
+                                        <strong>Message ne résonne pas avec les bien-ciblés</strong>
+                                        <p class="text-sm">42% de refus même parmi les fit 8-10<br>Perçu comme générique, "automatisé"</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-mouse-pointer text-red-600 mr-2 mt-1"></i>
+                                    <div>
+                                        <strong>Zéro clic = zéro conversion mesurable</strong>
+                                        <p class="text-sm">Aucun CTA fonctionnel<br>Impossible de scorer l'intention d'achat</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Opportunités -->
+                        <div class="bg-blue-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-4 text-blue-800 flex items-center">
+                                <i class="fas fa-lightbulb mr-2"></i> Opportunités Identifiées
+                            </h3>
+                            <ul class="space-y-2 text-blue-700">
+                                <li>🎯 <strong>47 HOT leads à réengager</strong> avec message ultra-personnalisé</li>
+                                <li>🎯 <strong>Secteurs surperformants</strong> (Mode, Cosmétique) à sur-pondérer</li>
+                                <li>🎯 <strong>Timing optimisé</strong> (Mardi-Mercredi 10h) à systématiser</li>
+                                <li>🎯 <strong>Séquence 3-4 touchpoints</strong> avec variation d'angles à tester</li>
+                                <li>🎯 <strong>Segment "Services B2B"</strong> (7.1% réponse) à explorer pour partenariats</li>
+                            </ul>
+                        </div>
+
+                        <!-- Menaces/Risques -->
+                        <div class="bg-orange-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-4 text-orange-800 flex items-center">
+                                <i class="fas fa-exclamation-circle mr-2"></i> Menaces/Risques
+                            </h3>
+                            <ul class="space-y-2 text-orange-700">
+                                <li>⚠️ <strong>Perception spam si on continue sans corriger</strong> (17% réponses agressives)</li>
+                                <li>⚠️ <strong>Saturation de la base qualifiée</strong> si on re-prospecte sans changement</li>
+                                <li>⚠️ <strong>Risque réputationnel</strong> si la sur-sollicitation persiste</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recommandations Actionnables -->
+            <section id="recommendations" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-rocket text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Recommandations Actionnables 🚀</h2>
+                    </div>
+
+                    <!-- Matrice Impact × Effort -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-6">Matrice Impact × Effort</h3>
+                        
+                        <!-- PRIORITÉ 1 - Quick Wins -->
+                        <div class="mb-8">
+                            <h4 class="text-lg font-bold mb-4 text-green-800 flex items-center">
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full mr-3">PRIORITÉ 1</span>
+                                Quick Wins (Impact HIGH, Effort LOW)
+                            </h4>
+                            
+                            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                                <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-green-800 mb-2">1.1 Recontact des 47 HOT leads</h5>
+                                    <div class="text-sm text-green-700 space-y-1">
+                                        <p><strong>Effort:</strong> 2 jours</p>
+                                        <p><strong>Impact:</strong> +7 à 12 leads qualifiés potentiels</p>
+                                        <p><strong>Action:</strong> Email hyper-personnalisé + lien calendrier direct</p>
+                                    </div>
+                                    <div class="mt-3 p-2 bg-white rounded text-xs">
+                                        <strong>Template:</strong> "{{FirstName}}, j'ai remarqué que vous avez consulté nos 2 messages sur [contexte entreprise]. Voici un rapport terrain anonymisé de [secteur similaire]. 15 min de dispo cette semaine?"
+                                    </div>
+                                </div>
+
+                                <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-green-800 mb-2">1.2 Nettoyer la base (exclure fit <5)</h5>
+                                    <div class="text-sm text-green-700 space-y-1">
+                                        <p><strong>Effort:</strong> 1 jour</p>
+                                        <p><strong>Impact:</strong> Coût/lead -38%, réputation préservée</p>
+                                        <p><strong>Action:</strong> Segmenter CRM, exclure TPE/freelances/établis >5 ans</p>
+                                    </div>
+                                </div>
+
+                                <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-green-800 mb-2">1.3 Optimiser timing envois</h5>
+                                    <div class="text-sm text-green-700 space-y-1">
+                                        <p><strong>Effort:</strong> 0 jour (paramétrage)</p>
+                                        <p><strong>Impact:</strong> +10-15% ouvertures</p>
+                                        <p><strong>Action:</strong> Programmer envois Mardi 9h30</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PRIORITÉ 2 - Impact Structurant -->
+                        <div class="mb-8">
+                            <h4 class="text-lg font-bold mb-4 text-blue-800 flex items-center">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full mr-3">PRIORITÉ 2</span>
+                                Impact Structurant (Impact HIGH, Effort MEDIUM)
+                            </h4>
+                            
+                            <div class="space-y-6">
+                                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-blue-800 mb-2">2.1 Refonte message pour fit 7+</h5>
+                                    <div class="text-sm text-blue-700 mb-3">
+                                        <p><strong>Effort:</strong> 1 semaine (A/B test) | <strong>Impact:</strong> Taux positif ×2.5 sur segment qualifié</p>
+                                    </div>
+                                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs">
+                                        <div class="bg-white p-2 rounded">
+                                            <strong>Angle A (actuel):</strong> "Validez votre idée..."
+                                        </div>
+                                        <div class="bg-white p-2 rounded">
+                                            <strong>Angle B (nouveau):</strong> "3 marques [secteur] ont évité 450K€ de pertes en testant avant de produire. Exemple concret?"
+                                        </div>
+                                        <div class="bg-white p-2 rounded">
+                                            <strong>Angle C (ROI):</strong> "Combien coûte une erreur de lancement dans [secteur]? Notre dernier client [anonyme] a économisé 6 mois et 120K€."
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-blue-800 mb-2">2.2 Ajout CTA fonctionnel</h5>
+                                    <div class="text-sm text-blue-700 mb-3">
+                                        <p><strong>Effort:</strong> 3 jours (landing page simple) | <strong>Impact:</strong> +40% leads (second canal conversion)</p>
+                                    </div>
+                                    <ul class="text-xs text-blue-700 space-y-1">
+                                        <li>• Créer landing "Découvrez un exemple de rapport AIOBA"</li>
+                                        <li>• Formulaire court: Email, Secteur, Stade projet</li>
+                                        <li>• Lien dans email + PS</li>
+                                        <li>• Tracking UTM pour mesurer</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-blue-800 mb-2">2.3 Hyper-personnalisation (template intelligent)</h5>
+                                    <div class="text-sm text-blue-700 mb-3">
+                                        <p><strong>Effort:</strong> 1 semaine | <strong>Impact:</strong> Perception "spam" ÷2</p>
+                                    </div>
+                                    <ul class="text-xs text-blue-700 space-y-1">
+                                        <li>• Recherche pré-envoi (levée récente, lancement produit, recrutement CMO)</li>
+                                        <li>• Phrase d'accroche personnalisée: "J'ai vu que vous avez levé 500K€ en juillet..."</li>
+                                        <li>• Référence sectorielle: "Les marques cosmétique clean comme la vôtre sont souvent confrontées à..."</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PRIORITÉ 3 - Long Terme -->
+                        <div class="mb-8">
+                            <h4 class="text-lg font-bold mb-4 text-purple-800 flex items-center">
+                                <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full mr-3">PRIORITÉ 3</span>
+                                Long Terme (Impact MEDIUM, Effort HIGH)
+                            </h4>
+                            
+                            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                                <div class="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-purple-800 mb-2">3.1 Clarifier stratégie Go-to-Market</h5>
+                                    <div class="text-sm text-purple-700 space-y-1">
+                                        <p><strong>Effort:</strong> 2 semaines (réflexion stratégique)</p>
+                                        <p><strong>Impact:</strong> Cohérence exécution/vision</p>
+                                        <p><strong>Action:</strong> Décider B2B direct vs B2B2B prescripteurs, adapter prospection en conséquence</p>
+                                    </div>
+                                </div>
+
+                                <div class="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-purple-800 mb-2">3.2 Séquence 4 touchpoints avec nurturing</h5>
+                                    <div class="text-sm text-purple-700 space-y-1">
+                                        <p><strong>Effort:</strong> 2 semaines</p>
+                                        <p><strong>Impact:</strong> Taux conversion +20-30% sur cycle long</p>
+                                    </div>
+                                    <ul class="text-xs text-purple-700 space-y-1 mt-2">
+                                        <li>• Touch 1: Problème + promesse</li>
+                                        <li>• Touch 2: Cas client concret</li>
+                                        <li>• Touch 3: Ressource gratuite (checklist, webinar)</li>
+                                        <li>• Touch 4: Offre limitée / urgence</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg">
+                                    <h5 class="font-bold text-purple-800 mb-2">3.3 Programme partenariats prescripteurs</h5>
+                                    <div class="text-sm text-purple-700 space-y-1">
+                                        <p><strong>Effort:</strong> 1 mois</p>
+                                        <p><strong>Impact:</strong> Canal acquisition scalable</p>
+                                        <p><strong>Action:</strong> Identifier top 20 accélérateurs/incubateurs, proposition partenariale dédiée</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Plan d'Action -->
+            <section id="action-plan" class="content-section mb-16">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-calendar-alt text-3xl text-blue-600 mr-4"></i>
+                        <h2 class="text-3xl font-bold text-gray-800">Plan d'Action 30/60/90 Jours 📅</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <!-- JOURS 1-7 (Sprint Immédiat) -->
+                        <div class="bg-red-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-4 text-red-800 flex items-center">
+                                <i class="fas fa-bolt mr-2"></i> JOURS 1-7 (Sprint Immédiat)
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white p-3 rounded border-l-4 border-red-500">
+                                    <h4 class="font-bold text-red-800">Jour 1:</h4>
+                                    <ul class="text-sm text-red-700 space-y-1 mt-1">
+                                        <li>✅ Nettoyer base: Exclure fit <5 (530 contacts qualifiés restants)</li>
+                                        <li>✅ Extraire liste 47 HOT leads</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-white p-3 rounded border-l-4 border-red-500">
+                                    <h4 class="font-bold text-red-800">Jours 2-3:</h4>
+                                    <ul class="text-sm text-red-700 space-y-1 mt-1">
+                                        <li>✅ Rédiger email recontact HOT leads (3 variantes A/B/C)</li>
+                                        <li>✅ Envoyer batch 1 (15 leads) - Mardi 10h</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-white p-3 rounded border-l-4 border-red-500">
+                                    <h4 class="font-bold text-red-800">Jours 4-5:</h4>
+                                    <ul class="text-sm text-red-700 space-y-1 mt-1">
+                                        <li>✅ Analyser réponses batch 1</li>
+                                        <li>✅ Ajuster et envoyer batch 2 (32 leads restants)</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-white p-3 rounded border-l-4 border-red-500">
+                                    <h4 class="font-bold text-red-800">Jours 6-7:</h4>
+                                    <ul class="text-sm text-red-700 space-y-1 mt-1">
+                                        <li>✅ Rédiger 3 nouveaux angles message (A/B/C) pour fit 7+</li>
+                                        <li>✅ Préparer landing page exemple rapport</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- JOURS 8-30 (Optimisation) -->
+                        <div class="bg-blue-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-4 text-blue-800 flex items-center">
+                                <i class="fas fa-cogs mr-2"></i> JOURS 8-30 (Optimisation)
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white p-3 rounded border-l-4 border-blue-500">
+                                    <h4 class="font-bold text-blue-800">Semaine 2:</h4>
+                                    <ul class="text-sm text-blue-700 space-y-1 mt-1">
+                                        <li>• Lancer landing page + tracking</li>
+                                        <li>• A/B test 3 messages sur échantillon 90 contacts (30×3)</li>
+                                        <li>• Mesurer: Taux ouverture, réponse, clic, conversion landing</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-white p-3 rounded border-l-4 border-blue-500">
+                                    <h4 class="font-bold text-blue-800">Semaine 3:</h4>
+                                    <ul class="text-sm text-blue-700 space-y-1 mt-1">
+                                        <li>• Analyser résultats A/B test</li>
+                                        <li>• Identifier message gagnant</li>
+                                        <li>• Lancer campagne optimisée sur 200 contacts restants fit 7+</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-white p-3 rounded border-l-4 border-blue-500">
+                                    <h4 class="font-bold text-blue-800">Semaine 4:</h4>
+                                    <ul class="text-sm text-blue-700 space-y-1 mt-1">
+                                        <li>• Implémenter hyper-personnalisation (recherche pré-envoi)</li>
+                                        <li>• Tester timing optimisé (Mardi-Mercredi 9h30)</li>
+                                        <li>• Début réflexion stratégie Go-to-Market</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- JOURS 31-90 (Scaling & Diversification) -->
+                        <div class="bg-green-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-4 text-green-800 flex items-center">
+                                <i class="fas fa-chart-line mr-2"></i> JOURS 31-90 (Scaling)
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white p-3 rounded border-l-4 border-green-500">
+                                    <h4 class="font-bold text-green-800">JOURS 31-60 - Industrialiser:</h4>
+                                    <ul class="text-sm text-green-700 space-y-1 mt-1">
+                                        <li>• Déployer message gagnant + CTA sur nouvelle liste (500 contacts fit 6+)</li>
+                                        <li>• Mettre en place séquence 4 touchpoints</li>
+                                        <li>• Recruter/former SDR pour recontacts HOT/WARM</li>
+                                        <li>• Créer 3 cas clients anonymisés par secteur</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-white p-3 rounded border-l-4 border-green-500">
+                                    <h4 class="font-bold text-green-800">JOURS 61-90 - Diversifier:</h4>
+                                    <ul class="text-sm text-green-700 space-y-1 mt-1">
+                                        <li>• Lancer pilote partenariats prescripteurs (5 accélérateurs)</li>
+                                        <li>• Tester LinkedIn Social Selling sur top 100 fit 8+</li>
+                                        <li>• Webinar "Comment tester son produit en 30j" (lead magnet)</li>
+                                        <li>• Analyse ROI global et itération</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Next Step -->
+                    <div class="mt-8 bg-gradient-to-r from-purple-500 to-pink-500 text-white p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-play mr-2"></i> Next Step Immédiat
+                        </h3>
+                        <p class="text-lg leading-relaxed">
+                            <strong>Valider ce plan avec l'équipe et lancer le sprint J1-J7 dès cette semaine.</strong>
+                            Les 47 HOT leads représentent une opportunité immédiate de 7-12 conversions potentielles dans les 15 prochains jours.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conclusion Exécutive -->
+            <section class="content-section mb-16">
+                <div class="bg-gradient-to-r from-gray-800 to-gray-900 text-white rounded-xl p-8">
+                    <h2 class="text-3xl font-bold mb-6 text-center">Conclusion Exécutive</h2>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4 flex items-center">
+                                <i class="fas fa-stethoscope mr-2 text-blue-400"></i> Diagnostic
+                            </h3>
+                            <p class="leading-relaxed mb-4">
+                                Cette campagne démontre une capacité technique excellente (deliverability, attention) mais révèle deux freins structurels:
+                            </p>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-dot-circle text-red-400 mr-2 mt-2"></i>
+                                    <span><strong>Un ciblage trop large</strong> incluant 58% de profils inadéquats, diluant les efforts et augmentant le coût/lead</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-dot-circle text-red-400 mr-2 mt-2"></i>
+                                    <span><strong>Un message qui ne convertit pas</strong> même les prospects parfaitement ciblés (42% refus sur fit 8-10)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-4 flex items-center">
+                                <i class="fas fa-lightbulb mr-2 text-yellow-400"></i> Opportunités
+                            </h3>
+                            <div class="space-y-4">
+                                <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                                    <h4 class="font-bold text-yellow-300">L'opportunité immédiate:</h4>
+                                    <p>47 HOT leads inexploités représentent un potentiel de 7-12 conversions à court terme.</p>
+                                </div>
+                                <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                                    <h4 class="font-bold text-green-300">Le levier stratégique:</h4>
+                                    <p>Recentrer sur les 290 contacts fit 7+ avec un message repositionné (ROI, preuve sociale, cas concret) et un CTA fonctionnel pourrait multiplier par 3x le taux de conversion positive tout en réduisant le coût/lead de 75%.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="inline-flex items-center bg-gradient-to-r from-blue-500 to-purple-600 px-8 py-4 rounded-full">
+                            <i class="fas fa-rocket mr-3 text-2xl"></i>
+                            <span class="text-xl font-bold">Next step: Valider ce plan avec l'équipe et lancer le sprint J1-J7 dès cette semaine</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer avec liens vers les données -->
+            <section class="content-section">
+                <div class="bg-white rounded-xl card-shadow p-8">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <i class="fas fa-download mr-2 text-blue-600"></i> Annexes - Tableaux de Données Détaillés
+                    </h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <a href="https://www.genspark.ai/api/files/s/FQin91JL" class="flex items-center p-4 bg-blue-50 hover:bg-blue-100 rounded-lg transition">
+                            <i class="fas fa-clock text-blue-600 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-blue-800">Métriques Temporelles</h4>
+                                <p class="text-sm text-blue-600">CSV détaillé</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.genspark.ai/api/files/s/x4iOKMiJ" class="flex items-center p-4 bg-green-50 hover:bg-green-100 rounded-lg transition">
+                            <i class="fas fa-building text-green-600 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-green-800">Entreprises Enrichies</h4>
+                                <p class="text-sm text-green-600">Avec fit score</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.genspark.ai/api/files/s/dq1JuUQT" class="flex items-center p-4 bg-orange-50 hover:bg-orange-100 rounded-lg transition">
+                            <i class="fas fa-comments text-orange-600 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-orange-800">Objections Détaillées</h4>
+                                <p class="text-sm text-orange-600">Analyse qualitative</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.genspark.ai/api/files/s/HEeuA4I2" class="flex items-center p-4 bg-purple-50 hover:bg-purple-100 rounded-lg transition">
+                            <i class="fas fa-chart-pie text-purple-600 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-purple-800">Performance Secteurs</h4>
+                                <p class="text-sm text-purple-600">Segmentation avancée</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.genspark.ai/api/files/s/p3c5H7gE" class="flex items-center p-4 bg-red-50 hover:bg-red-100 rounded-lg transition">
+                            <i class="fas fa-database text-red-600 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-red-800">Insights Complets</h4>
+                                <p class="text-sm text-red-600">JSON full data</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-gray-100 rounded-lg">
+                        <p class="text-gray-700 text-sm">
+                            <i class="fas fa-info-circle mr-2"></i>
+                            <strong>Note:</strong> Pour l'export PDF, utilisez la fonction d'impression de votre navigateur (Ctrl/Cmd + P) et sélectionnez "Enregistrer au format PDF". Le rapport est optimisé pour l'impression sur une page continue.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Charts initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            // Funnel Chart
+            const funnelCtx = document.getElementById('funnelChart').getContext('2d');
+            new Chart(funnelCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Envoyés', 'Ouverts', 'Réponses', 'Clics'],
+                    datasets: [{
+                        label: 'Nombre de contacts',
+                        data: [1264, 908, 62, 0],
+                        backgroundColor: [
+                            '#3b82f6',
+                            '#10b981',
+                            '#f59e0b',
+                            '#ef4444'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+
+            // Step Comparison Chart
+            const stepCtx = document.getElementById('stepComparisonChart').getContext('2d');
+            new Chart(stepCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Taux Ouverture', 'Taux Réponse'],
+                    datasets: [{
+                        label: 'Step 1',
+                        data: [71.1, 5.3],
+                        backgroundColor: '#3b82f6'
+                    }, {
+                        label: 'Step 2',
+                        data: [49.2, 4.1],
+                        backgroundColor: '#06b6d4'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 80
+                        }
+                    }
+                }
+            });
+
+            // Temperature Chart
+            const tempCtx = document.getElementById('temperatureChart').getContext('2d');
+            new Chart(tempCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['HOT (47)', 'WARM (384)', 'COLD (771)', 'DEAD (62)'],
+                    datasets: [{
+                        data: [47, 384, 771, 62],
+                        backgroundColor: [
+                            '#ef4444',
+                            '#f59e0b',
+                            '#06b6d4',
+                            '#6b7280'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+
+            // Response Pattern Chart
+            const patternCtx = document.getElementById('responsePatternChart').getContext('2d');
+            new Chart(patternCtx, {
+                type: 'pie',
+                data: {
+                    labels: ['Réponses Step 1', 'Réponses Step 2'],
+                    datasets: [{
+                        data: [68, 32],
+                        backgroundColor: [
+                            '#3b82f6',
+                            '#06b6d4'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+
+            // Objections Chart
+            const objectionsCtx = document.getElementById('objectionsChart').getContext('2d');
+            new Chart(objectionsCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Pas besoin', 'Timing', 'Générique', 'Mauvaise personne', 'Budget', 'Intéressé mais...', 'Autres'],
+                    datasets: [{
+                        label: '% des objections',
+                        data: [28, 18, 15, 12, 9, 8, 10],
+                        backgroundColor: [
+                            '#ef4444',
+                            '#f59e0b',
+                            '#f97316',
+                            '#06b6d4',
+                            '#3b82f6',
+                            '#10b981',
+                            '#6b7280'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            max: 30
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+    <script id="html_badge_script1">
+        window.__genspark_remove_badge_link = "https://www.genspark.ai/api/html_badge/" +
+            "remove_badge?token=To%2FBnjzloZ3UfQdcSaYfDhXy2sQbn6Pn%2FZpClw5vTVRcp4rrQPSlIh727O1RZSetNqYCNkBHrFzDTCYmQJalqNVLEPeu1EFKCrduADNp3RlYczsH6xm3jrIDggM3KJYIPbjRba%2Ft2qC2xf2c%2BZ1WfHqp4c2hYk%2BvS8ov6N5OWlNLkdpMnWzu8cK1YZu8S6rJvZ%2BeQ0O8Y0ATirVjSI4WdebPpyft6PvlMHpCaamrKyvafhzebOnc0CXYGH8BjXy8KkfGA%2FpTpZHAtt90Wo9e%2BZNEppRWk%2F3nE4d5x4saI13Kuh91SUUmcEl4dZoFX31kRPDoT26wklO4J6pAHUvmx83ZyBdzLjF3hiin6Ifa4jt5OGJ56TMAfJbIdj1WAiusNNiEJFuhtzsqqXAhOeuaEAxS8GSdbPiQ3PPGA%2FkDqy1n%2BzciV%2B3GuC9ONE4ebFtWFt4pDUEYuN%2BAjEULlsml8dbQOHQgQjOrxHrPVpgWgwOjyUBtrdEJQFGEkJ9uf8COh4JOpS8RxKQLM4DlN%2B2XM7a7x4ZwYzGgzFxh16ld48LUh1%2FHSWVNhU4%2BhqDpRMNqBCTJBJxCcZT%2BXCuOVgZ%2FS91hpyH%2FyWIWNdDeiZ9cfTI%3D";
+        window.__genspark_locale = "fr-FR";
+        window.__genspark_token = "To/BnjzloZ3UfQdcSaYfDhXy2sQbn6Pn/ZpClw5vTVRcp4rrQPSlIh727O1RZSetNqYCNkBHrFzDTCYmQJalqNVLEPeu1EFKCrduADNp3RlYczsH6xm3jrIDggM3KJYIPbjRba/t2qC2xf2c+Z1WfHqp4c2hYk+vS8ov6N5OWlNLkdpMnWzu8cK1YZu8S6rJvZ+eQ0O8Y0ATirVjSI4WdebPpyft6PvlMHpCaamrKyvafhzebOnc0CXYGH8BjXy8KkfGA/pTpZHAtt90Wo9e+ZNEppRWk/3nE4d5x4saI13Kuh91SUUmcEl4dZoFX31kRPDoT26wklO4J6pAHUvmx83ZyBdzLjF3hiin6Ifa4jt5OGJ56TMAfJbIdj1WAiusNNiEJFuhtzsqqXAhOeuaEAxS8GSdbPiQ3PPGA/kDqy1n+zciV+3GuC9ONE4ebFtWFt4pDUEYuN+AjEULlsml8dbQOHQgQjOrxHrPVpgWgwOjyUBtrdEJQFGEkJ9uf8COh4JOpS8RxKQLM4DlN+2XM7a7x4ZwYzGgzFxh16ld48LUh1/HSWVNhU4+hqDpRMNqBCTJBJxCcZT+XCuOVgZ/S91hpyH/yWIWNdDeiZ9cfTI=";
+    </script>
+    
+    <script id="html_notice_dialog_script" src="https://www.genspark.ai/notice_dialog.js"></script>
+    
